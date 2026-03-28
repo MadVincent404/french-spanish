@@ -1,0 +1,7 @@
+streamlit==1.43.2
+torch==2.5.1
+transformers==4.49.0
+peft==0.14.0
+sentencepiece==0.2.0
+protobuf==5.29.4
+accelerate==1.4.0
